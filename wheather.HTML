@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .weather-card {
+      background: rgba(255, 255, 255, 0.2);
+      padding: 20px;
+      border-radius: 20px;
+      width: 350px;
+      text-align: center;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+      backdrop-filter: blur(10px);
+    }
+    .weather-card h2 {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+    .weather-card input {
+      padding: 10px;
+      width: 80%;
+      border: none;
+      border-radius: 10px;
+      margin-bottom: 15px;
+      outline: none;
+    }
+    .weather-card button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 10px;
+      background: #4A90E2;
+      color: white;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .weather-card button:hover {
+      background: #357ABD;
+    }
+    .weather-info {
+      margin-top: 20px;
+    }
+    .city{
+          font-size: 20px;
+      font-weight: bold;
+      color: #2c3e50;
+      margin-bottom: 10px;
+    }
+    .humidity{
+     font-size: 16px;
+      margin-top: 8px;
+      color: #2980b9;
+      font-weight: 500;
+    }
+    .temp {
+      font-size: 40px;
+      font-weight: bold;
+    }
+    .desc {
+      font-size: 18px;
+      margin: 5px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="weather-card">
+    <h2>🌤 Weather App</h2>
+    <input class="enter" type="text" placeholder="Enter city name">
+    <button class="show">Get Weather</button>
+    <div class="weather-info">
+      <p class="city"></p>
+      <p class="temp"></p>
+      <p class="desc"></p>
+      <p class="humidity"></p>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
